@@ -1,0 +1,61 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.9.34607.119
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "UniversityMultiTable", "UniversityMultiTable\UniversityMultiTable.csproj", "{690D4DF1-048A-4DEA-9CAB-AEB36186662F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "UniversityAdjacencyList", "UniversityAdjacencyList\UniversityAdjacencyList.csproj", "{F571A27E-22C2-4DE2-906C-CD1EB20DB8DC}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "UniversityBridgeTable", "UniversityBridgeTable\UniversityBridgeTable.csproj", "{58EE1808-8D73-4A13-A5FE-F7E5E112BA27}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "UniversityFlatTable", "UniversityFlatTable\UniversityFlatTable.csproj", "{B1E9A4C1-9752-4F7C-A9BA-DF0A2E54D1E0}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "UniversityNestedSet", "UniversityNestedSet\UniversityNestedSet.csproj", "{3054B868-F63F-4AD9-BA8D-B1F4761550F4}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "UniversityPathTables", "UniversityPathTables\UniversityPathTables.csproj", "{D7EDDFDA-8AD1-4BA4-A2DE-FE51F675AFC7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "UniversityGraphDatabase", "UniversityGraphDatabase\UniversityGraphDatabase.csproj", "{309131EE-38FA-464C-87D0-F13C4E551919}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{690D4DF1-048A-4DEA-9CAB-AEB36186662F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{690D4DF1-048A-4DEA-9CAB-AEB36186662F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{690D4DF1-048A-4DEA-9CAB-AEB36186662F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{690D4DF1-048A-4DEA-9CAB-AEB36186662F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F571A27E-22C2-4DE2-906C-CD1EB20DB8DC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F571A27E-22C2-4DE2-906C-CD1EB20DB8DC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F571A27E-22C2-4DE2-906C-CD1EB20DB8DC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F571A27E-22C2-4DE2-906C-CD1EB20DB8DC}.Release|Any CPU.Build.0 = Release|Any CPU
+		{58EE1808-8D73-4A13-A5FE-F7E5E112BA27}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{58EE1808-8D73-4A13-A5FE-F7E5E112BA27}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{58EE1808-8D73-4A13-A5FE-F7E5E112BA27}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{58EE1808-8D73-4A13-A5FE-F7E5E112BA27}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B1E9A4C1-9752-4F7C-A9BA-DF0A2E54D1E0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B1E9A4C1-9752-4F7C-A9BA-DF0A2E54D1E0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B1E9A4C1-9752-4F7C-A9BA-DF0A2E54D1E0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B1E9A4C1-9752-4F7C-A9BA-DF0A2E54D1E0}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3054B868-F63F-4AD9-BA8D-B1F4761550F4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3054B868-F63F-4AD9-BA8D-B1F4761550F4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3054B868-F63F-4AD9-BA8D-B1F4761550F4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3054B868-F63F-4AD9-BA8D-B1F4761550F4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D7EDDFDA-8AD1-4BA4-A2DE-FE51F675AFC7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D7EDDFDA-8AD1-4BA4-A2DE-FE51F675AFC7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D7EDDFDA-8AD1-4BA4-A2DE-FE51F675AFC7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D7EDDFDA-8AD1-4BA4-A2DE-FE51F675AFC7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{309131EE-38FA-464C-87D0-F13C4E551919}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{309131EE-38FA-464C-87D0-F13C4E551919}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{309131EE-38FA-464C-87D0-F13C4E551919}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{309131EE-38FA-464C-87D0-F13C4E551919}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {9604B9E1-8C4A-4B6B-B2EF-4AAEFBAE6204}
+	EndGlobalSection
+EndGlobal

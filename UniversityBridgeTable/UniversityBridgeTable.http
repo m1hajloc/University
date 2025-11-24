@@ -1,0 +1,6 @@
+@UniversityBridgeTable_HostAddress = http://localhost:5109
+
+GET {{UniversityBridgeTable_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

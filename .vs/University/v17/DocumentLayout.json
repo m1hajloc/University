@@ -1,0 +1,190 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\mihaj\\OneDrive\\Desktop\\Diplomski\\University\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{309131EE-38FA-464C-87D0-F13C4E551919}|UniversityGraphDatabase\\UniversityGraphDatabase.csproj|c:\\users\\mihaj\\onedrive\\desktop\\diplomski\\university\\universitygraphdatabase\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{309131EE-38FA-464C-87D0-F13C4E551919}|UniversityGraphDatabase\\UniversityGraphDatabase.csproj|solutionrelative:universitygraphdatabase\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{309131EE-38FA-464C-87D0-F13C4E551919}|UniversityGraphDatabase\\UniversityGraphDatabase.csproj|C:\\Users\\mihaj\\OneDrive\\Desktop\\Diplomski\\University\\universitygraphdatabase\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{309131EE-38FA-464C-87D0-F13C4E551919}|UniversityGraphDatabase\\UniversityGraphDatabase.csproj|solutionrelative:universitygraphdatabase\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{309131EE-38FA-464C-87D0-F13C4E551919}|UniversityGraphDatabase\\UniversityGraphDatabase.csproj|c:\\users\\mihaj\\onedrive\\desktop\\diplomski\\university\\universitygraphdatabase\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{309131EE-38FA-464C-87D0-F13C4E551919}|UniversityGraphDatabase\\UniversityGraphDatabase.csproj|solutionrelative:universitygraphdatabase\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{309131EE-38FA-464C-87D0-F13C4E551919}|UniversityGraphDatabase\\UniversityGraphDatabase.csproj|c:\\users\\mihaj\\onedrive\\desktop\\diplomski\\university\\universitygraphdatabase\\services\\neo4jservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{309131EE-38FA-464C-87D0-F13C4E551919}|UniversityGraphDatabase\\UniversityGraphDatabase.csproj|solutionrelative:universitygraphdatabase\\services\\neo4jservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{309131EE-38FA-464C-87D0-F13C4E551919}|UniversityGraphDatabase\\UniversityGraphDatabase.csproj|C:\\Users\\mihaj\\OneDrive\\Desktop\\Diplomski\\University\\universitygraphdatabase\\services\\professorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{309131EE-38FA-464C-87D0-F13C4E551919}|UniversityGraphDatabase\\UniversityGraphDatabase.csproj|solutionrelative:universitygraphdatabase\\services\\professorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{309131EE-38FA-464C-87D0-F13C4E551919}|UniversityGraphDatabase\\UniversityGraphDatabase.csproj|C:\\Users\\mihaj\\OneDrive\\Desktop\\Diplomski\\University\\universitygraphdatabase\\controllers\\professorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{309131EE-38FA-464C-87D0-F13C4E551919}|UniversityGraphDatabase\\UniversityGraphDatabase.csproj|solutionrelative:universitygraphdatabase\\controllers\\professorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{309131EE-38FA-464C-87D0-F13C4E551919}|UniversityGraphDatabase\\UniversityGraphDatabase.csproj|C:\\Users\\mihaj\\OneDrive\\Desktop\\Diplomski\\University\\universitygraphdatabase\\services\\universityentityservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{309131EE-38FA-464C-87D0-F13C4E551919}|UniversityGraphDatabase\\UniversityGraphDatabase.csproj|solutionrelative:universitygraphdatabase\\services\\universityentityservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{309131EE-38FA-464C-87D0-F13C4E551919}|UniversityGraphDatabase\\UniversityGraphDatabase.csproj|C:\\Users\\mihaj\\OneDrive\\Desktop\\Diplomski\\University\\universitygraphdatabase\\models\\dtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{309131EE-38FA-464C-87D0-F13C4E551919}|UniversityGraphDatabase\\UniversityGraphDatabase.csproj|solutionrelative:universitygraphdatabase\\models\\dtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{309131EE-38FA-464C-87D0-F13C4E551919}|UniversityGraphDatabase\\UniversityGraphDatabase.csproj|C:\\Users\\mihaj\\OneDrive\\Desktop\\Diplomski\\University\\universitygraphdatabase\\models\\professor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{309131EE-38FA-464C-87D0-F13C4E551919}|UniversityGraphDatabase\\UniversityGraphDatabase.csproj|solutionrelative:universitygraphdatabase\\models\\professor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{309131EE-38FA-464C-87D0-F13C4E551919}|UniversityGraphDatabase\\UniversityGraphDatabase.csproj|C:\\Users\\mihaj\\OneDrive\\Desktop\\Diplomski\\University\\universitygraphdatabase\\controllers\\universityentitycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{309131EE-38FA-464C-87D0-F13C4E551919}|UniversityGraphDatabase\\UniversityGraphDatabase.csproj|solutionrelative:universitygraphdatabase\\controllers\\universityentitycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\mihaj\\OneDrive\\Desktop\\Diplomski\\University\\UniversityGraphDatabase\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "UniversityGraphDatabase\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\mihaj\\OneDrive\\Desktop\\Diplomski\\University\\UniversityGraphDatabase\\appsettings.Development.json",
+              "RelativeToolTip": "UniversityGraphDatabase\\appsettings.Development.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-23T13:57:04.473Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\mihaj\\OneDrive\\Desktop\\Diplomski\\University\\UniversityGraphDatabase\\appsettings.json",
+              "RelativeDocumentMoniker": "UniversityGraphDatabase\\appsettings.json",
+              "ToolTip": "C:\\Users\\mihaj\\OneDrive\\Desktop\\Diplomski\\University\\UniversityGraphDatabase\\appsettings.json",
+              "RelativeToolTip": "UniversityGraphDatabase\\appsettings.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAQAAAAbAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-23T13:56:57.364Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Neo4jService.cs",
+              "DocumentMoniker": "C:\\Users\\mihaj\\OneDrive\\Desktop\\Diplomski\\University\\UniversityGraphDatabase\\Services\\Neo4jService.cs",
+              "RelativeDocumentMoniker": "UniversityGraphDatabase\\Services\\Neo4jService.cs",
+              "ToolTip": "C:\\Users\\mihaj\\OneDrive\\Desktop\\Diplomski\\University\\UniversityGraphDatabase\\Services\\Neo4jService.cs",
+              "RelativeToolTip": "UniversityGraphDatabase\\Services\\Neo4jService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABYAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T13:38:54.846Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\mihaj\\OneDrive\\Desktop\\Diplomski\\University\\UniversityGraphDatabase\\Program.cs",
+              "RelativeDocumentMoniker": "UniversityGraphDatabase\\Program.cs",
+              "ToolTip": "C:\\Users\\mihaj\\OneDrive\\Desktop\\Diplomski\\University\\UniversityGraphDatabase\\Program.cs",
+              "RelativeToolTip": "UniversityGraphDatabase\\Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAAnAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T13:30:27.069Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ProfessorController.cs",
+              "DocumentMoniker": "C:\\Users\\mihaj\\OneDrive\\Desktop\\Diplomski\\University\\UniversityGraphDatabase\\Controllers\\ProfessorController.cs",
+              "RelativeDocumentMoniker": "UniversityGraphDatabase\\Controllers\\ProfessorController.cs",
+              "ToolTip": "C:\\Users\\mihaj\\OneDrive\\Desktop\\Diplomski\\University\\UniversityGraphDatabase\\Controllers\\ProfessorController.cs",
+              "RelativeToolTip": "UniversityGraphDatabase\\Controllers\\ProfessorController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAIAAAAmAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T13:28:38.885Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Professor.cs",
+              "DocumentMoniker": "C:\\Users\\mihaj\\OneDrive\\Desktop\\Diplomski\\University\\UniversityGraphDatabase\\Models\\Professor.cs",
+              "RelativeDocumentMoniker": "UniversityGraphDatabase\\Models\\Professor.cs",
+              "ToolTip": "C:\\Users\\mihaj\\OneDrive\\Desktop\\Diplomski\\University\\UniversityGraphDatabase\\Models\\Professor.cs",
+              "RelativeToolTip": "UniversityGraphDatabase\\Models\\Professor.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAqwAsAAAATAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T13:12:06.047Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ProfessorService.cs",
+              "DocumentMoniker": "C:\\Users\\mihaj\\OneDrive\\Desktop\\Diplomski\\University\\UniversityGraphDatabase\\Services\\ProfessorService.cs",
+              "RelativeDocumentMoniker": "UniversityGraphDatabase\\Services\\ProfessorService.cs",
+              "ToolTip": "C:\\Users\\mihaj\\OneDrive\\Desktop\\Diplomski\\University\\UniversityGraphDatabase\\Services\\ProfessorService.cs",
+              "RelativeToolTip": "UniversityGraphDatabase\\Services\\ProfessorService.cs",
+              "ViewState": "AQIAALoAAAAAAAAAAAAmwMYAAAAoAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T13:08:47.876Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "DTOs.cs",
+              "DocumentMoniker": "C:\\Users\\mihaj\\OneDrive\\Desktop\\Diplomski\\University\\UniversityGraphDatabase\\Models\\DTOs.cs",
+              "RelativeDocumentMoniker": "UniversityGraphDatabase\\Models\\DTOs.cs",
+              "ToolTip": "C:\\Users\\mihaj\\OneDrive\\Desktop\\Diplomski\\University\\UniversityGraphDatabase\\Models\\DTOs.cs",
+              "RelativeToolTip": "UniversityGraphDatabase\\Models\\DTOs.cs",
+              "ViewState": "AQIAAAkAAAAAAAAAAAAgwBYAAAAjAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T12:46:11.332Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "UniversityEntityController.cs",
+              "DocumentMoniker": "C:\\Users\\mihaj\\OneDrive\\Desktop\\Diplomski\\University\\UniversityGraphDatabase\\Controllers\\UniversityEntityController.cs",
+              "RelativeDocumentMoniker": "UniversityGraphDatabase\\Controllers\\UniversityEntityController.cs",
+              "ToolTip": "C:\\Users\\mihaj\\OneDrive\\Desktop\\Diplomski\\University\\UniversityGraphDatabase\\Controllers\\UniversityEntityController.cs",
+              "RelativeToolTip": "UniversityGraphDatabase\\Controllers\\UniversityEntityController.cs",
+              "ViewState": "AQIAAC8AAAAAAAAAAAAIwEcAAAAmAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T12:38:10.784Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "UniversityEntityService.cs",
+              "DocumentMoniker": "C:\\Users\\mihaj\\OneDrive\\Desktop\\Diplomski\\University\\UniversityGraphDatabase\\Services\\UniversityEntityService.cs",
+              "RelativeDocumentMoniker": "UniversityGraphDatabase\\Services\\UniversityEntityService.cs",
+              "ToolTip": "C:\\Users\\mihaj\\OneDrive\\Desktop\\Diplomski\\University\\UniversityGraphDatabase\\Services\\UniversityEntityService.cs",
+              "RelativeToolTip": "UniversityGraphDatabase\\Services\\UniversityEntityService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAUAAAAhAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T12:09:57.959Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

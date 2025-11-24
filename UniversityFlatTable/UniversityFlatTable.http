@@ -1,0 +1,6 @@
+@UniversityFlatTable_HostAddress = http://localhost:5151
+
+GET {{UniversityFlatTable_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

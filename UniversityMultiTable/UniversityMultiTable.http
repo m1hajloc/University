@@ -1,0 +1,6 @@
+@UniversityMultiTable_HostAddress = http://localhost:5192
+
+GET {{UniversityMultiTable_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
